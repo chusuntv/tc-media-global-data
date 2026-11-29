@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-11-28T21:24:06Z",
+  "last_success_at": "2026-11-29T02:39:36Z",
   "last_full_refresh_at": "2026-11-28T04:41:17Z",
   "video_counts": {
     "music": 222,
     "edm": 38,
     "shorts": 353,
-    "cartoon": 2431,
-    "drama": 2243,
+    "cartoon": 2433,
+    "drama": 2245,
     "music_shorts": 353,
     "music_long": 38,
-    "movies": 2431
+    "movies": 2433
   },
   "source_counts": {
     "music": 575,
-    "movies": 397,
+    "movies": 399,
     "movies2": 190,
     "movies3": 272,
     "movies4": 57,
@@ -23,7 +23,7 @@
     "movies7": 635,
     "drama": 131,
     "drama2": 319,
-    "drama3": 120,
+    "drama3": 122,
     "drama4": 324,
     "drama5": 803,
     "drama6": 729
@@ -37,7 +37,7 @@
     },
     "movies": {
       "handle": "@Thaolac6868",
-      "video_count": 397,
+      "video_count": 399,
       "sync_status": "ok",
       "error": ""
     },
@@ -91,7 +91,7 @@
     },
     "drama3": {
       "handle": "@trieuvyreview",
-      "video_count": 120,
+      "video_count": 122,
       "sync_status": "ok",
       "error": ""
     },
