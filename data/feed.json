@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T11:01:42Z",
+  "generated_at": "2026-11-29T19:33:45Z",
   "last_full_refresh_at": "2026-11-29T11:01:42Z",
   "channels": {
     "music": {
@@ -118,6 +118,174 @@
     }
   },
   "videos": [
+    {
+      "id": "gct9gvLfHyM",
+      "title": "Phần 4: Trấn Áp Chư Thiên, Khởi Đầu Với Hệ Thống Phản Diện",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-29T15:48:17Z",
+      "duration_seconds": 10474,
+      "thumbnail_url": "https://i.ytimg.com/vi/gct9gvLfHyM/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "4o568s_lW2w",
+      "title": "Phần 1-4 | 8,5 GIỜ | Gấp 1 Tỷ Lần Sát Thương, Thiên Phú Phế Vật Nhưng Mình Ta Chấp Cả Server",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T15:28:21Z",
+      "duration_seconds": 30786,
+      "thumbnail_url": "https://i.ytimg.com/vi/4o568s_lW2w/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "9cZK3NxmUf0",
+      "title": "Phần 8: Lão Ăn Mày Tự Chôn Trong Chum, Thức Tỉnh Kỳ Năng Nghịch Thiên Tu Tiên",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-29T14:15:25Z",
+      "duration_seconds": 9257,
+      "thumbnail_url": "https://i.ytimg.com/vi/9cZK3NxmUf0/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "hmPlXlwpopA",
+      "title": "7 GIỜ | Phế Vật Không Linh Căn - Nhưng Ta Có Thể Sửa Đổi Mọi Loại Công Pháp Tu Thành Bất Tử",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T13:26:41Z",
+      "duration_seconds": 25603,
+      "thumbnail_url": "https://i.ytimg.com/vi/hmPlXlwpopA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "dz0nwtLyJ38",
+      "title": "Trôi Dạt Đảo Hoang: Tôi Thức Tỉnh Sức Mạnh Bá Chủ | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-29T13:00:20Z",
+      "duration_seconds": 8930,
+      "thumbnail_url": "https://i.ytimg.com/vi/dz0nwtLyJ38/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "94UIbbepGms",
+      "title": "Tạp Dịch Ngũ Hành Phế Linh Căn - Hệ Thống Thành Thạo Mọi Kỹ Năng Chỉ Sau 1 Lần Luyện Tập",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T12:48:58Z",
+      "duration_seconds": 8055,
+      "thumbnail_url": "https://i.ytimg.com/vi/94UIbbepGms/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "qjGnyXXHkRg",
+      "title": "Ayah Tunggal Jualan Keliling Demi Anak, Diganggu Preman! Ternyata Dewa Perang Rahasia, Hajar Semua!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-11-29T12:30:38Z",
+      "duration_seconds": 4716,
+      "thumbnail_url": "https://i.ytimg.com/vi/qjGnyXXHkRg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "f8k9mxLrZEA",
+      "title": "5 GIỜ | Thiếu Gia Lưu Đày - Ta Tu Thành Tiên Nhân Bất Tử Nhờ Một Miếng Ngọc Vỡ",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T12:09:57Z",
+      "duration_seconds": 17270,
+      "thumbnail_url": "https://i.ytimg.com/vi/f8k9mxLrZEA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "7WzWnqFhozQ",
+      "title": "Quy Tắc Quái Đàm Tôi Dùng Tiếng Lòng Vạn Vật Đánh Bại Mọi Phó Bản Quỷ Dị! | Đậu Đậu Vietsub",
+      "channel": "movies6",
+      "channel_title": "Đậu Đậu Vietsub",
+      "published_at": "2026-11-29T12:00:06Z",
+      "duration_seconds": 9079,
+      "thumbnail_url": "https://i.ytimg.com/vi/7WzWnqFhozQ/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "nkAJzu2Zdhw",
+      "title": "Phần 7-P3: Mang Linh Căn Tầm Thường, Thiếu Niên Khổ Tu Tiên Đạo, Nghịch Thiên Cải Mệnh",
+      "channel": "movies3",
+      "channel_title": "Não Phẳng Tu Tiên",
+      "published_at": "2026-11-29T11:32:20Z",
+      "duration_seconds": 1367,
+      "thumbnail_url": "https://i.ytimg.com/vi/nkAJzu2Zdhw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "14MgSwC-LQA",
+      "title": "Pria Miskin Bawa 2 Ayam Hutan Melamar, Dituduh Mencuri! Sistem Pemanggil Satwa Bikin Semua Sujud!",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-11-29T11:30:02Z",
+      "duration_seconds": 3628,
+      "thumbnail_url": "https://i.ytimg.com/vi/14MgSwC-LQA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "iFkJ7miFcBs",
+      "title": "4 GIỜ | Mỗi Ngày Tăng 1 Năm Tu Vi - Vô Tình Nhặt Được Tàn Kiếm Kích Hoạt Hệ Thống Nghịch Thiên",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-11-29T11:27:19Z",
+      "duration_seconds": 13600,
+      "thumbnail_url": "https://i.ytimg.com/vi/iFkJ7miFcBs/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "5OuDXb6q0nU",
       "title": "CEO Pura-Pura Miskin Lihat Istri Peluk Cium Pria Di Panggung, Diam-Diam Balas Dendam Bikin Melarat",
