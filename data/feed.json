@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T03:33:26Z",
+  "generated_at": "2026-12-17T10:36:30Z",
   "last_full_refresh_at": "2026-11-30T23:43:46Z",
   "channels": {
     "music": {
@@ -118,6 +118,230 @@
     }
   },
   "videos": [
+    {
+      "id": "J4s2vUW1YbI",
+      "title": "PHẦN 6 - TẬP 6 | BẢN ĐẸP | Thiên Đạo Sụp Đổ - Từ Phàm Nhân Ta Nghịch Thiên Tu Đạo",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T10:32:37Z",
+      "duration_seconds": 1988,
+      "thumbnail_url": "https://i.ytimg.com/vi/J4s2vUW1YbI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "AFqoJmB7p28",
+      "title": "Pengemis Beli Rongsokan Diremehkan, Punya Sistem Ubah Barang Rusak Jadi Barang Mewah, Jadi Miliarder",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-17T10:30:28Z",
+      "duration_seconds": 2457,
+      "thumbnail_url": "https://i.ytimg.com/vi/AFqoJmB7p28/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "oUia5_iO4fo",
+      "title": "CEO Wanita Pulang Kampung, Baju Robek Digigit Anjing, Ditolong Pengemis, Minta Nikah Balas Budi",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-17T10:00:29Z",
+      "duration_seconds": 7471,
+      "thumbnail_url": "https://i.ytimg.com/vi/oUia5_iO4fo/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "y18Tr2YHfrI",
+      "title": "Her Fiancé Chooses Another Woman, but She Breaks Free from a Mysterious Force and Reclaims Her Life",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-17T10:00:04Z",
+      "duration_seconds": 5555,
+      "thumbnail_url": "https://i.ytimg.com/vi/y18Tr2YHfrI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "2IxlWtYKqNU",
+      "title": "4,5 GIỜ | Loạn Thần Đỉnh - Tạp Dịch Phế Linh Căn Cường Hóa Đan Dược Thành Thần Đan Tu Luyện",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T09:45:10Z",
+      "duration_seconds": 16643,
+      "thumbnail_url": "https://i.ytimg.com/vi/2IxlWtYKqNU/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "ySZbUvEBP04",
+      "title": "Pengemis Pingsan Kelaparan di Jalan, Diselamatkan CEO Wanita, Dewa Perang yang Hilang Menikahinya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-17T09:30:19Z",
+      "duration_seconds": 3150,
+      "thumbnail_url": "https://i.ytimg.com/vi/ySZbUvEBP04/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "OgIY6qgj718",
+      "title": "PHẦN 2 | Võ Hồn Đại Lục - Phế Vật Song Sinh Võ Hồn - Nào Ngờ Tu Thành Vô Địch Trê Đại Lục",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T08:37:45Z",
+      "duration_seconds": 12817,
+      "thumbnail_url": "https://i.ytimg.com/vi/OgIY6qgj718/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "6IEhjd9QNtw",
+      "title": "Pengemis Jual Rongsok Beli Perahu Rusak Diejek ke Laut Maut Naga Dewa Pandu Tangkap Ikan Mahal, Kaya",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-17T08:15:39Z",
+      "duration_seconds": 6233,
+      "thumbnail_url": "https://i.ytimg.com/vi/6IEhjd9QNtw/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "1iISXd-ITwA",
+      "title": "16 GIỜ THỎA MÃN | Điểm Danh Vạn Giới - Tạp Dịch Không Linh Căn Nhờ Điểm Danh Tu Thanh Tiên Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T07:29:09Z",
+      "duration_seconds": 56489,
+      "thumbnail_url": "https://i.ytimg.com/vi/1iISXd-ITwA/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "KslrHpLINlg",
+      "title": "PHẦN 3 | Hệ Thống Điểm Danh Thần Cấp - Từ Phế Vật Thành Thiên Tiên Cảnh Đỉnh Phong",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T06:30:04Z",
+      "duration_seconds": 8917,
+      "thumbnail_url": "https://i.ytimg.com/vi/KslrHpLINlg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "v9xg7HnjOH8",
+      "title": "Transmigrasi Jadi Pengemis Tua, 2 Menantu Tercantik Di Desa Dihina Preman, Dia Langsung Balas Dendam",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-17T06:00:00Z",
+      "duration_seconds": 5990,
+      "thumbnail_url": "https://i.ytimg.com/vi/v9xg7HnjOH8/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "gfV46vAL4RI",
+      "title": "A Poor Man Uses His Divine Eyes to Claim an Antique Base Worth 8 Million Yuan After His Friend Lies",
+      "channel": "drama3",
+      "channel_title": "Jake Sully ",
+      "published_at": "2026-12-17T05:00:30Z",
+      "duration_seconds": 4430,
+      "thumbnail_url": "https://i.ytimg.com/vi/gfV46vAL4RI/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "qLOmE6s90dQ",
+      "title": "Gadis Miskin Antar Kue Rela Serahkan Diri Demi Pria Keracunan, Ternyata Miliarder Menikahinya",
+      "channel": "drama6",
+      "channel_title": "Sambal Clips",
+      "published_at": "2026-12-17T05:00:24Z",
+      "duration_seconds": 4781,
+      "thumbnail_url": "https://i.ytimg.com/vi/qLOmE6s90dQ/maxresdefault.jpg",
+      "embeddable": false,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "pw1meYHqkwg",
+      "title": "11 GIỜ THỎA MÃN | Chuyến Tàu Tận Thế - Ta Có Khả Năng Dung Hợp Vạn Vật Vượt Qua Thử Thách Tận Thế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T04:32:32Z",
+      "duration_seconds": 39871,
+      "thumbnail_url": "https://i.ytimg.com/vi/pw1meYHqkwg/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
+    {
+      "id": "3NKpvndLI3g",
+      "title": "CEO Mabuk Hamili Gadis Dan Salah Kenali Penolong, 5 Tahun Baru Tahu Ia Susah Besarkan Anak Sendiri",
+      "channel": "drama5",
+      "channel_title": "Gado-Gado Clips",
+      "published_at": "2026-12-17T04:15:57Z",
+      "duration_seconds": 5237,
+      "thumbnail_url": "https://i.ytimg.com/vi/3NKpvndLI3g/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "drama"
+      ]
+    },
+    {
+      "id": "xmuikzX6knc",
+      "title": "PHẦN 3 | BẢN ĐẸP | Đế Thể Bất Bại - Thiếu Chủ Bị Hủy Hôn Kích Hoạt Thánh Thể Thành Đại Đế",
+      "channel": "movies",
+      "channel_title": "Thảo Lác ",
+      "published_at": "2026-12-17T03:59:58Z",
+      "duration_seconds": 9990,
+      "thumbnail_url": "https://i.ytimg.com/vi/xmuikzX6knc/maxresdefault.jpg",
+      "embeddable": true,
+      "kind": "regular",
+      "categories": [
+        "cartoon"
+      ]
+    },
     {
       "id": "1LWzU3YV41I",
       "title": "PHẦN 5 | BẢN ĐẸP | Sinh Tồn Tận Thế Trên Cao Tốc - Hệ Thống Nâng Cấp Vũ Trang Thần Cấp",
@@ -6069,20 +6293,6 @@
       ]
     },
     {
-      "id": "KYiYsYx4hr4",
-      "title": "7,5 GIỜ THỎA MÃN | Triệu Hồi Sư Nghề Nghiệp Ẩn SSS+ Hệ Thống Phù Văn Thần Cấp Cộng Dồn Vô Hạn",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-03T04:18:29Z",
-      "duration_seconds": 26194,
-      "thumbnail_url": "https://i.ytimg.com/vi/KYiYsYx4hr4/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
       "id": "6MO4TZIl_ow",
       "title": "Mantan Dewa Perang Jualan Cakwe di Pinggir Jalan, Sekali Pukul Geng Pemalak Tumbang",
       "channel": "drama6",
@@ -6370,20 +6580,6 @@
       "published_at": "2026-12-02T05:00:03Z",
       "duration_seconds": 9703,
       "thumbnail_url": "https://i.ytimg.com/vi/5OZKOXaYY5s/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "2W8hixowrt0",
-      "title": "4,5 GIỜ | Sư Phụ Phế Nhất Tông Môn Thu Đồ - Nào Ngờ Lại Bất Bại - Diệt Đại Đế Chỉ Bằng 1 Tay",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-02T04:15:09Z",
-      "duration_seconds": 16151,
-      "thumbnail_url": "https://i.ytimg.com/vi/2W8hixowrt0/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
