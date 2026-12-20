@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T20:19:02Z",
+  "generated_at": "2026-12-20T23:54:40Z",
   "last_full_refresh_at": "2026-11-30T23:43:46Z",
   "channels": {
     "music": {
@@ -5308,20 +5308,6 @@
       "published_at": "2026-12-08T10:00:09Z",
       "duration_seconds": 10699,
       "thumbnail_url": "https://i.ytimg.com/vi/HtGpp9n3LxA/maxresdefault.jpg",
-      "embeddable": true,
-      "kind": "regular",
-      "categories": [
-        "cartoon"
-      ]
-    },
-    {
-      "id": "5zaXx_6fu-E",
-      "title": "P1-3 | 14,5 GIỜ THỎA MÃN | Ngày Tận Thế - Sống Sót Đến Cùng - Hệ Thống Không Gian Thần Cấp",
-      "channel": "movies",
-      "channel_title": "Thảo Lác ",
-      "published_at": "2026-12-08T09:30:29Z",
-      "duration_seconds": 51945,
-      "thumbnail_url": "https://i.ytimg.com/vi/5zaXx_6fu-E/maxresdefault.jpg",
       "embeddable": true,
       "kind": "regular",
       "categories": [
